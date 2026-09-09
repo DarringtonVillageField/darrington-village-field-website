@@ -44,13 +44,12 @@
       "slug": "santa-special",
       "name": "Santa Special",
       "shortName": "Santa Special",
-      "status": "date-pending",
-      "start": null,
-      "displayDate": "December 2026 · date to be confirmed",
+      "status": "scheduled",
+      "start": "2026-12-19",
       "timezone": "Europe/London",
-      "summary": "Santa is planning his return to Darrington in December 2026. Further details will be announced soon.",
+      "summary": "Santa has announced that he's coming back to visit Darrington on Saturday, 19th December 2026.",
       "pageUrl": "/events/santa-special/",
-      "lastReviewed": "2026-07-24"
+      "lastReviewed": "2026-09-08"
     },
     {
       "id": "feast-fayre-2027",
